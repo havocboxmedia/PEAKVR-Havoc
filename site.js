@@ -1,4 +1,4 @@
-﻿const repo = "https://github.com/havocboxmedia/PEAKVR-Havoc";
+const repo = "https://github.com/havocboxmedia/PEAKVR-Havoc";
 
 const setLinks = (selector, suffix = "") => {
   document.querySelectorAll(selector).forEach((el) => {
@@ -7,7 +7,7 @@ const setLinks = (selector, suffix = "") => {
 };
 
 setLinks("[data-github]");
-setLinks("[data-download]", "/releases/latest");
+setLinks("[data-download]", "/releases/tag/v1.0-peak3.1-preview2");
 setLinks("[data-issues]", "/issues");
 
 const observer = new IntersectionObserver((entries) => {

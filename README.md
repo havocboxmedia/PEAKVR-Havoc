@@ -11,14 +11,14 @@ A PCVR conversion for **PEAK**, made by **SabSnake** and published by **HavocBox
 - Wrist inventory, backpack interaction and free-hands fallback
 - VR settings, comfort options and control rebinding
 - OBS / spectator camera tools with centered view and custom FOV
-- One-click Windows installer
+- Windows update installer for existing Havoc installations
 
 ## Install
 
-1. Download the latest installer from **Releases**.
-2. Run `PEAKVR-Havoc-Installer-v1.0.exe`.
+1. Close PEAK. Download the [Preview 2 update](https://github.com/havocboxmedia/PEAKVR-Havoc/releases/tag/v1.0-peak3.1-preview2). Requires an existing Havoc installation with dependencies.
+2. Run `PEAKVR-Havoc-Update-v1.0-PEAK3.1-Preview2.exe`.
 3. Confirm the detected PEAK folder.
-4. Click **Install / Update**.
+4. Click **Update existing mod**.
 5. Start SteamVR.
 6. Launch PEAK normally through Steam.
 
@@ -29,3 +29,5 @@ A PCVR conversion for **PEAK**, made by **SabSnake** and published by **HavocBox
 - Inspired / based on: [PEAKVR by Andrey04o](https://github.com/Andrey04o/PeakVR)
 
 This is an unofficial community mod and is not affiliated with PEAK's developers or publisher.
+
+Preview 2 is experimental; headset, Quest and multiplayer gameplay verification remains pending. Corresponding GPLv3 source is attached to the release.
