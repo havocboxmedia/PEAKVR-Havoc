@@ -7,7 +7,7 @@ const setLinks = (selector, suffix = "") => {
 };
 
 setLinks("[data-github]");
-setLinks("[data-download]", "/releases/tag/v1.0-peak3.1-preview2");
+setLinks("[data-download]", "/releases/tag/v1.0-peak3.1-preview3");
 setLinks("[data-issues]", "/issues");
 
 const observer = new IntersectionObserver((entries) => {

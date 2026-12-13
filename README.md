@@ -15,8 +15,8 @@ A PCVR conversion for **PEAK**, made by **SabSnake** and published by **HavocBox
 
 ## Install
 
-1. Close PEAK. Download the [Preview 2 update](https://github.com/havocboxmedia/PEAKVR-Havoc/releases/tag/v1.0-peak3.1-preview2). Requires an existing Havoc installation with dependencies.
-2. Run `PEAKVR-Havoc-Update-v1.0-PEAK3.1-Preview2.exe`.
+1. Close PEAK. Download the [Preview 3 update](https://github.com/havocboxmedia/PEAKVR-Havoc/releases/tag/v1.0-peak3.1-preview3). Requires an existing Havoc installation with dependencies.
+2. Run `PEAKVR-Havoc-Update-v1.0-PEAK3.1-Preview3.exe`.
 3. Confirm the detected PEAK folder.
 4. Click **Update existing mod**.
 5. Start SteamVR.
@@ -30,4 +30,4 @@ A PCVR conversion for **PEAK**, made by **SabSnake** and published by **HavocBox
 
 This is an unofficial community mod and is not affiliated with PEAK's developers or publisher.
 
-Preview 2 is experimental; headset, Quest and multiplayer gameplay verification remains pending. Corresponding GPLv3 source is attached to the release.
+Preview 3 is experimental; headset, Quest and multiplayer gameplay verification remains pending. Corresponding GPLv3 source is attached to the release.
